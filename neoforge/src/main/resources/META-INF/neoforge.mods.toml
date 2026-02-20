@@ -1,0 +1,42 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "GPL-3.0"
+
+[[mods]]
+logoFile = "icon.png"
+modId = "myth_basilisks"
+version = "${version}"
+displayName = "Mobs of Mythology: Basilisks"
+authors = "kyber-6"
+description = '''
+Basilisks from Mobs of Mythology
+'''
+
+[[dependencies.myth_basilisks]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.myth_basilisks]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.myth_basilisks]]
+modId = "architectury"
+type = "required"
+versionRange = "[13.0.8,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.myth_basilisks]]
+modId = "azurelib"
+type = "required"
+versionRange = "[2.3.0,)"
+ordering = "NONE"
+side = "BOTH"
+

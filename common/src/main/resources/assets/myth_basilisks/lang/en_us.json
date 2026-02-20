@@ -1,0 +1,10 @@
+{
+  "category.myth_basilisks": "Mobs of Mythology: Basilisks",
+  "entity.myth_basilisks.basilisk": "Basilisk",
+  "item.myth_basilisks.basilisk_spawn_egg": "Basilisk Spawn Egg",
+  "item.myth_basilisks.basilisk_head": "Basilisk Head",
+  "config.screen.myth_basilisks": "Mobs of Mythology: Basilisks Config",
+  "config.myth_basilisks.option.basiliskHealth": "Basilisk Health",
+  "config.myth_basilisks.option.basiliskAttackDamage": "Basilisk Attack Damage",
+  "config.myth_basilisks.option.basiliskSpawnWeight": "Basilisk Spawn Weight"
+}

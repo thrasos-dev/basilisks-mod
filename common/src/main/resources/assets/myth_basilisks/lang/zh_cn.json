@@ -1,0 +1,10 @@
+{
+  "category.myth_basilisks": "神话生物: 蛇怪",
+  "entity.myth_basilisks.basilisk": "蛇怪",
+  "item.myth_basilisks.basilisk_spawn_egg": "蛇怪刷怪蛋",
+  "item.myth_basilisks.basilisk_head": "蛇怪头颅",
+  "config.screen.myth_basilisks": "神话生物: 蛇怪配置",
+  "config.myth_basilisks.option.basiliskHealth": "蛇怪生命值",
+  "config.myth_basilisks.option.basiliskAttackDamage": "蛇怪攻击伤害",
+  "config.myth_basilisks.option.basiliskSpawnWeight": "Basilisk Spawn Weight"
+}
